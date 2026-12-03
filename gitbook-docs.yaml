@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: How MacSoftPark reads a Mac installer
+  structure:
+    - type: space
+      key: methodology
+      title: Methodology
+      path: methodology
+      default: true
+      content:
+        directory: ./
+        language: en
