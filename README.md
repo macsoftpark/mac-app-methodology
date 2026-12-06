@@ -13,4 +13,4 @@ Nothing is run. The installer is downloaded, unpacked and read as data.
 - [Signature and notarization](signature.md)
 - [What the method cannot tell](limits.md)
 
-The results for 664 apps are published as open data: <https://macsoftpark.net/wp-json/mtc/v1/dataset.json>.
+The results for 665 apps are published as open data: <https://macsoftpark.net/wp-json/mtc/v1/dataset.json>.
